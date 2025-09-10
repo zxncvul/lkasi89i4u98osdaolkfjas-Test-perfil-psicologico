@@ -1,0 +1,1575 @@
+{
+  "title": "Cuestionario Psicológico Integral (300 Ítems)",
+  "blocks": [
+    {
+      "id": 1,
+      "title": "Bloque 1: Big Five y rasgos nucleares (40 ítems)",
+      "description": "Este bloque evalúa los Cinco Grandes rasgos de personalidad: Apertura a la experiencia , Responsabilidad/Escrupulosidad , Extraversión , Amabilidad y Neuroticismo/Estabilidad emocional . Se incluyen ítems representativos de cada dimensión (y algunos invertidos), inspirados en instrumentos validados como el NEO PI-R. Cada ítem es una afirmación personal a calificar en escala Likert 1-5, donde 1 = «Muy en desacuerdo» y 5 = «Muy de acuerdo».",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Me considero una persona sociable que disfruta conociendo gente nueva.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero estar rodeado de gente a pasar tiempo a solas.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "En las reuniones sociales, suelo ser el alma de la fiesta.",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "No me gusta llamar la atención en grupos grandes.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Me siento cómodo iniciando conversaciones con personas que acabo de conocer .",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "A menudo me quedo callado cuando estoy en un grupo numeroso.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "Disfruto participando activamente en eventos sociales.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "En situaciones sociales nuevas, me cuesta tomar la iniciativa.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "Me preocupo sinceramente por los problemas de los demás.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo confiar en las personas hasta que se demuestre lo contrario.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Me resulta difícil decir que no cuando alguien me pide ayuda.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "A veces, sin querer , ofendo a la gente con mis comentarios.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "Trato de ser amable incluso con personas que acabo de conocer .",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "En una discusión, tiendo a ceder para no herir los sentimientos de la otra persona.",
+          "id": 14
+        },
+        {
+          "type": "likert",
+          "prompt": "Me molesta mucho cuando alguien no está de acuerdo conmigo.",
+          "id": 15
+        },
+        {
+          "type": "likert",
+          "prompt": "Hago un esfuerzo consciente por empatizar con las emociones de los demás.",
+          "id": 16
+        },
+        {
+          "type": "likert",
+          "prompt": "Siempre estoy preparado y organizado en mis tareas.",
+          "id": 17
+        },
+        {
+          "type": "likert",
+          "prompt": "Con frecuencia dejo mis cosas desordenadas por cualquier lugar .",
+          "id": 18
+        },
+        {
+          "type": "likert",
+          "prompt": "Me esfuerzo por cumplir mis obligaciones aunque sean difíciles.",
+          "id": 19
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta terminar las cosas que empiezo.",
+          "id": 20
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy muy meticuloso y me fijo en los detalles en mi trabajo.",
+          "id": 21
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero improvisar antes que seguir un plan estricto.",
+          "id": 22
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo posponer tareas importantes hasta el último momento.",
+          "id": 23
+        },
+        {
+          "type": "likert",
+          "prompt": "Me considero una persona responsable y cumplidora.",
+          "id": 24
+        },
+        {
+          "type": "likert",
+          "prompt": "Me pongo nervioso o ansioso con facilidad ante situaciones de estrés.",
+          "id": 25
+        },
+        {
+          "type": "likert",
+          "prompt": "Casi siempre me siento relajado y tranquilo.",
+          "id": 26
+        },
+        {
+          "type": "likert",
+          "prompt": "Me preocupo por muchas cosas, incluso cuando no son tan importantes.",
+          "id": 27
+        },
+        {
+          "type": "likert",
+          "prompt": "Rara vez me siento triste o decaído.",
+          "id": 28
+        },
+        {
+          "type": "likert",
+          "prompt": "Tengo cambios de humor frecuentes sin razón aparente.",
+          "id": 29
+        },
+        {
+          "type": "likert",
+          "prompt": "Me molesto o irrito fácilmente cuando las cosas no salen bien.",
+          "id": 30
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo mantener la calma incluso en situaciones difíciles.",
+          "id": 31
+        },
+        {
+          "type": "likert",
+          "prompt": "A menudo me siento abrumado por mis propias emociones.",
+          "id": 32
+        },
+        {
+          "type": "likert",
+          "prompt": "Tengo mucha imaginación y disfruto explorando ideas nuevas.",
+          "id": 33
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero la rutina y lo familiar en lugar de probar cosas nuevas.",
+          "id": 34
+        },
+        {
+          "type": "likert",
+          "prompt": "Me atraen el arte, la música o la literatura poco convencionales.",
+          "id": 35
+        },
+        {
+          "type": "likert",
+          "prompt": "Busco experiencias distintas aunque impliquen salir de mi zona de confort.",
+          "id": 36
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta entender conceptos abstractos o teóricos. (1-5) 1",
+          "id": 37
+        },
+        {
+          "type": "likert",
+          "prompt": "Disfruto aprendiendo sobre culturas y perspectivas diferentes.",
+          "id": 38
+        },
+        {
+          "type": "likert",
+          "prompt": "Me considero una persona curiosa respecto al mundo que me rodea.",
+          "id": 39
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo evitar conversaciones sobre temas muy intelectuales o filosóficos.",
+          "id": 40
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Bloque 2: Procesamiento emocional y regulación afectiva (40\nítems)",
+      "description": "Este apartado explora cómo la persona percibe, expresa y maneja sus emociones , cubriendo la identificación emocional, la expresión (o supresión) de sentimientos y estrategias de autorregulación. Se basa en modelos de regulación emocional como el de Gross, que distingue la re-evaluación cognitiva (reinterpretar las situaciones) de la supresión expresiva de emociones . Se incluyen afirmaciones Likert y algunos ítems de respuesta forzada A/B que reflejan diferentes estilos de afrontamiento afectivo.",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Soy capaz de identificar con claridad lo que estoy sintiendo en cada momento.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando me enfado, suelo mantener la calma por fuera aunque por dentro esté molesto.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "Me resulta difícil controlar mis emociones cuando estoy bajo mucho estrés.",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "Expreso abiertamente mis sentimientos con las personas de mi confianza.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo ocultar mis emociones negativas para no preocupar a los demás.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando algo me entristece, busco actividades que me animen.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "A veces siento emociones muy intensas sin saber exactamente por qué.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy consciente de cómo cambian mis estados de ánimo a lo largo del día.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando estoy ansioso, practico técnicas (por ejemplo, respirar profundo) para calmarme.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta recuperarme rápidamente después de una discusión o disgusto fuerte.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Si algo me da miedo, trato de enfrentarlo poco a poco en vez de evitarlo.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "En momentos de mucha alegría, tiendo a compartir mi felicidad con los demás.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando estoy frustrado, pierdo la paciencia con facilidad.",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy capaz de tranquilizarme a mí mismo cuando siento ira o enfado.",
+          "id": 14
+        },
+        {
+          "type": "likert",
+          "prompt": "A menudo reprimo las ganas de llorar incluso cuando lo necesito.",
+          "id": 15
+        },
+        {
+          "type": "likert",
+          "prompt": "Después de un día difícil, puedo desconectar emocionalmente y relajarme.",
+          "id": 16
+        },
+        {
+          "type": "likert",
+          "prompt": "Mis emociones suelen afectar mi capacidad de concentrarme en mis tareas.",
+          "id": 17
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando estoy muy contento, se nota en mi forma de actuar .",
+          "id": 18
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo reflexionar sobre por qué me siento de determinada manera.",
+          "id": 19
+        },
+        {
+          "type": "likert",
+          "prompt": "En situaciones tensas, me esfuerzo por no reaccionar impulsivamente.",
+          "id": 20
+        },
+        {
+          "type": "ab",
+          "prompt": "Cuando algo me enfada mucho, es más probable que: A) lo hable calmadamente con la persona involucrada; B) me lo guarde y me distancie.",
+          "id": 21
+        },
+        {
+          "type": "ab",
+          "prompt": "Al enfrentar una mala noticia: A) suelo llorar o expresar mi tristeza abiertamente; B) permanezco tranquilo y no muestro lo que siento.",
+          "id": 22
+        },
+        {
+          "type": "ab",
+          "prompt": "Para aliviar la ansiedad: A) practico ejercicio o respiración profunda; B) me distraigo con otras actividades.",
+          "id": 23
+        },
+        {
+          "type": "ab",
+          "prompt": "Si un amigo hiere mis sentimientos: A) se lo comunico inmediatamente; B) me lo guardo y dejo que pase el tiempo.",
+          "id": 24
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy capaz de comprender por qué ciertas situaciones me hacen sentir mal.",
+          "id": 25
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando estoy de muy buen humor , es difícil que algo arruine ese estado.",
+          "id": 26
+        },
+        {
+          "type": "likert",
+          "prompt": "Si me siento abrumado por mis emociones, busco ayuda o consejo de alguien.",
+          "id": 27
+        },
+        {
+          "type": "likert",
+          "prompt": "Hay emociones que me cuesta aceptar en mí mismo (por ejemplo, envidia o rabia).",
+          "id": 28
+        },
+        {
+          "type": "likert",
+          "prompt": "Intento encontrar el lado positivo incluso en las emociones desagradables.",
+          "id": 29
+        },
+        {
+          "type": "likert",
+          "prompt": "Mis emociones suelen influir mucho en mis decisiones.",
+          "id": 30
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando recuerdo eventos tristes, vuelvo a sentir esas emociones intensamente.",
+          "id": 31
+        },
+        {
+          "type": "likert",
+          "prompt": "Tengo facilidad para empatizar con las emociones ajenas. (1-5) 38.",
+          "id": 32
+        },
+        {
+          "type": "likert",
+          "prompt": "En momentos de euforia, puedo comportarme de forma imprudente o impulsiva.",
+          "id": 33
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando estoy muy desanimado o deprimido, me cuesta salir de ese estado.",
+          "id": 34
+        },
+        {
+          "type": "likert",
+          "prompt": "Con frecuencia le pongo nombre a lo que siento (por ejemplo, “estoy frustrado”, “estoy entusiasmado”).",
+          "id": 35
+        },
+        {
+          "type": "likert",
+          "prompt": "Si algo me provoca miedo, tiendo a evitar enfrentarlo.",
+          "id": 36
+        },
+        {
+          "type": "likert",
+          "prompt": "Sé cómo calmar a otras personas cuando están alteradas emocionalmente.",
+          "id": 37
+        },
+        {
+          "type": "likert",
+          "prompt": "Me considero una persona emocionalmente sensible.",
+          "id": 38
+        },
+        {
+          "type": "likert",
+          "prompt": "Procuro no dejarme llevar por las emociones del momento sin pensar primero.",
+          "id": 39
+        },
+        {
+          "type": "likert",
+          "prompt": "A veces mis reacciones emocionales me sorprenden incluso a mí mismo.",
+          "id": 40
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Bloque 3: Relaciones interpersonales (30 ítems)",
+      "description": "Examina el estilo interpersonal del individuo: habilidades de comunicación, confianza, manejo de conflictos, estilo de apego y la importancia del apoyo social. Las relaciones personales de calidad se asocian con mejor salud mental y bienestar - por ejemplo, tener lazos sociales fuertes correlaciona con menor depresión y mayor esperanza de vida . Este bloque incluye ítems Likert sobre hábitos y sentimientos en las relaciones, además de algunas preguntas A/B sobre estilos de interacción (afrontamiento de conflictos, preferencia por colaboración vs. liderazgo, etc.)",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Me resulta fácil entablar conversación con personas nuevas.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "Mantengo contacto frecuente con mis amigos y mi familia cercana.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero escuchar a los demás antes que hablar de mí mismo en una conversación.",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta confiar plenamente en otras personas.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Trato de ponerme en el lugar del otro cuando alguien me cuenta sus problemas.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "Si un amigo me decepciona, se lo hago saber abiertamente.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "Evito mostrar mis debilidades incluso con quienes me conocen bien.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "Disfruto trabajando en equipo para lograr objetivos comunes.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "En mis relaciones tiendo a ceder para evitar discusiones.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Me siento incómodo al recibir elogios o muestras de cariño.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Tengo facilidad para hacer amigos allí donde voy.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "Si noto tensión con alguien, intento hablarlo pronto para aclararlo.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "En una relación amorosa, expreso abiertamente lo que siento.",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta mantener relaciones de amistad por mucho tiempo.",
+          "id": 14
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo ser yo quien organiza planes para reunirme con mis seres queridos.",
+          "id": 15
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando alguien me critica, lo tomo muy personal y me hiere.",
+          "id": 16
+        },
+        {
+          "type": "likert",
+          "prompt": "Considero que soy bueno mediando en conflictos entre otros.",
+          "id": 17
+        },
+        {
+          "type": "likert",
+          "prompt": "Tiendo a depender emocionalmente de las personas que quiero.",
+          "id": 18
+        },
+        {
+          "type": "likert",
+          "prompt": "Respeto los límites personales que otros me señalan.",
+          "id": 19
+        },
+        {
+          "type": "likert",
+          "prompt": "Valoro mucho las opiniones de mis amigos al tomar decisiones importantes.",
+          "id": 20
+        },
+        {
+          "type": "ab",
+          "prompt": "En una discusión con un amigo: A) afronto el problema de inmediato hablando sinceramente; B) evito la confrontación hasta que las cosas se calmen.",
+          "id": 21
+        },
+        {
+          "type": "ab",
+          "prompt": "Cuando trabajo con otros: A) suelo asumir el liderazgo en el grupo; B) prefiero colaborar sin necesidad de liderar .",
+          "id": 22
+        },
+        {
+          "type": "ab",
+          "prompt": "En mis relaciones personales priorizo: A) la honestidad, aunque a veces duela; B) la armonía, evitando enfrentamientos.",
+          "id": 23
+        },
+        {
+          "type": "ab",
+          "prompt": "Respecto a mis amistades: A) tengo un grupo muy amplio de conocidos; B) tengo pocos amigos pero muy cercanos.",
+          "id": 24
+        },
+        {
+          "type": "likert",
+          "prompt": "Me siento cómodo compartiendo detalles íntimos de mi vida con mis amigos más cercanos.",
+          "id": 25
+        },
+        {
+          "type": "likert",
+          "prompt": "Si un conocido pasa por un mal momento, me ofrezco a ayudar activamente.",
+          "id": 26
+        },
+        {
+          "type": "likert",
+          "prompt": "Tengo dificultad para perdonar y olvidar cuando alguien cercano me hiere.",
+          "id": 27
+        },
+        {
+          "type": "likert",
+          "prompt": "En general mantengo relaciones cordiales incluso con personas que no me caen bien. (1-5) 33.",
+          "id": 28
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo establecer límites claros cuando siento que me piden más de lo que puedo dar .",
+          "id": 29
+        },
+        {
+          "type": "likert",
+          "prompt": "Es importante para mí sentirme valorado por los demás en mi entorno.",
+          "id": 30
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Bloque 4: Motivación y valores (30 ítems)",
+      "description": "Indaga las motivaciones personales , metas y sistema de valores del individuo. Se consideran tanto motivaciones intrínsecas (interés, crecimiento personal) como extrínsecas (recompensas externas como dinero o reconocimiento) , así como los valores éticos, familiares, espirituales y culturales que guían la conducta. Este bloque se inspira en teorías como la de la Autodeterminación (Deci & Ryan), que enfatiza la importancia de satisfacer las necesidades de autonomía, competencia y relación para el bienestar . Incluye afirmaciones Likert y preguntas A/B sobre preferencias ante dilemas de valores.",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Me marco metas claras y trabajo duro para alcanzarlas.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "Encuentro motivación al saber que lo que hago tiene un propósito significativo.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "El reconocimiento y elogio de los demás es de mis mayores motivadores.",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero disfrutar del presente antes que sacrificarme por beneficios futuros.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Valoro la honestidad por encima de la conveniencia personal.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "Estoy dispuesto a asumir riesgos para lograr mis objetivos.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "Ayudar a los demás me proporciona un sentido de propósito en la vida.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta encontrar motivación si una tarea no me apasiona.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "El éxito profesional es de las cosas más importantes para mí.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy perseverante incluso cuando los resultados tardan en llegar .",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Mis decisiones importantes suelen guiarse por mis valores personales.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "Disfruto aprendiendo cosas nuevas aunque no me sean útiles de inmediato.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "Me considero una persona ambiciosa.",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Daría prioridad a mi familia y relaciones antes que a mi carrera.",
+          "id": 14
+        },
+        {
+          "type": "likert",
+          "prompt": "Trato de vivir de acuerdo con mis principios éticos en todo momento.",
+          "id": 15
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero la seguridad y estabilidad a tener que lidiar con muchos cambios.",
+          "id": 16
+        },
+        {
+          "type": "likert",
+          "prompt": "La creatividad y la autoexpresión son más importantes para mí que ganar mucho dinero.",
+          "id": 17
+        },
+        {
+          "type": "likert",
+          "prompt": "Necesito sentir que estoy creciendo o avanzando constantemente en la vida.",
+          "id": 18
+        },
+        {
+          "type": "likert",
+          "prompt": "Ser reconocido como alguien exitoso es fundamental en cómo me veo a mí mismo.",
+          "id": 19
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero cooperar antes que competir con los demás.",
+          "id": 20
+        },
+        {
+          "type": "ab",
+          "prompt": "En el trabajo, me motiva más: A) alcanzar un puesto alto con buen salario; B) sentir que mi trabajo tiene un impacto positivo.",
+          "id": 21
+        },
+        {
+          "type": "ab",
+          "prompt": "Al tomar decisiones de vida, priorizo: A) mis metas personales y ambiciones; B) las necesidades y expectativas de mi familia.",
+          "id": 22
+        },
+        {
+          "type": "ab",
+          "prompt": "Si tuviera que definirme: A) soy idealista, guiado por mis valores; B) soy pragmático, me adapto a lo que conviene en cada momento.",
+          "id": 23
+        },
+        {
+          "type": "ab",
+          "prompt": "Preferiría un estilo de vida: A) estable, rutinario y seguro; B) lleno de cambios, retos y aventura.",
+          "id": 24
+        },
+        {
+          "type": "likert",
+          "prompt": "El reconocimiento social (fama, prestigio) me motiva más que la satisfacción personal.",
+          "id": 25
+        },
+        {
+          "type": "likert",
+          "prompt": "Mis valores culturales o espirituales guían muchas de mis acciones.",
+          "id": 26
+        },
+        {
+          "type": "likert",
+          "prompt": "Considero que tener un propósito claro le da sentido a la vida.",
+          "id": 27
+        },
+        {
+          "type": "likert",
+          "prompt": "Me adaptaría a un trabajo que no me guste si me asegura una remuneración muy alta.",
+          "id": 28
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero trabajar en algo que me apasione aunque gane menos dinero.",
+          "id": 29
+        },
+        {
+          "type": "likert",
+          "prompt": "Me motivan más los desafíos difíciles que las tareas fáciles y seguras. (1-5) 29.",
+          "id": 30
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Bloque 5: Mecanismos de defensa y afrontamiento (20 ítems)",
+      "description": "Evalúa estrategias que la persona emplea ante el estrés y la ansiedad. Esto abarca mecanismos de defensa inconscientes (p.ej. negación, proyección, racionalización) definidos clásicamente en el psicoanálisis , así como estrategias de afrontamiento conscientes (p.ej. afrontamiento centrado en el problema vs. en la emoción ). Las estrategias de coping pueden catalogarse como adaptativas o desadaptativas según si resuelven la situación o solo evaden el problema . Los ítems presentan situaciones de manejo del estrés en formato Likert y A/B.",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Cuando algo malo me sucede, inicialmente actúo como si no hubiera pasado nada.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "Tiendo a culpar a otros de mis frustraciones o errores.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "Trato de encontrar explicaciones lógicas a mis fracasos para sentirme mejor .",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo bromear incluso en situaciones serias para aliviar la tensión.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Me enfado conmigo mismo en lugar de mostrar enfado hacia otros.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "Ante un problema grave, mi primera reacción es buscar ayuda o soluciones prácticas.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando me siento abrumado, evito pensar en el problema hasta sentirme preparado.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "A veces me han dicho que me pongo \"a la defensiva\" cuando me critican.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "Recurro a actividades como ejercicio, meditación o aficiones para manejar el estrés.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta admitir ante los demás cuando algo me afecta emocionalmente.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Si me siento culpable por algo, intento reparar el daño en lugar de justificarme.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "Ante una situación estresante, me digo a mí mismo que todo va a salir bien.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando cometo un error , pienso en excusas para no sentirme tan mal.",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero enfrentar de inmediato los problemas que me generan ansiedad.",
+          "id": 14
+        },
+        {
+          "type": "likert",
+          "prompt": "En discusiones, a veces cambio de tema para no enfrentar el conflicto.",
+          "id": 15
+        },
+        {
+          "type": "likert",
+          "prompt": "Tiendo a restar importancia a mis preocupaciones diciéndome que \"no es para tanto\".",
+          "id": 16
+        },
+        {
+          "type": "ab",
+          "prompt": "Cuando alguien me critica: A) reflexiono por si tiene parte de razón; B) me pongo a la defensiva y me justifico.",
+          "id": 17
+        },
+        {
+          "type": "ab",
+          "prompt": "Al enfrentar un evento muy estresante: A) hablo de ello con alguien de confianza; B) prefiero no hablar del tema y seguir adelante.",
+          "id": 18
+        },
+        {
+          "type": "ab",
+          "prompt": "En una situación de estrés prolongado: A) tomo medidas activas para cambiar la situación; B) me resigno y me distraigo para sobrellevarlo.",
+          "id": 19
+        },
+        {
+          "type": "likert",
+          "prompt": "Utilizo técnicas de relajación o respiración cuando la ansiedad me supera.",
+          "id": 20
+        },
+        {
+          "type": "open",
+          "prompt": "Bloque 6: Experiencias vitales (20 ítems abiertas) Nota: Se invita aquí a relatar experiencias de vida significativas - tanto positivas como negativas - para comprender la historia personal del individuo. La investigación sugiere que articular y dar sentido a los acontecimientos vitales contribuye a la coherencia de la propia identidad narrativa . Este bloque, de preguntas abiertas, explora recuerdos de infancia, logros, pérdidas y momentos decisivos que puedan haber marcado a la persona. Describe una experiencia de tu infancia que te marcó significativamente.",
+          "id": 21
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cuál ha sido el momento más feliz de tu vida hasta ahora y por qué?",
+          "id": 22
+        },
+        {
+          "type": "open",
+          "prompt": "Cuenta una experiencia en la que enfrentaste un gran desafío personal. ¿Cómo lo superaste?",
+          "id": 23
+        },
+        {
+          "type": "open",
+          "prompt": "Relata un recuerdo de la adolescencia que haya influido en quién eres hoy.",
+          "id": 24
+        },
+        {
+          "type": "open",
+          "prompt": "Describe la pérdida más dolorosa que has vivido. ¿Cómo cambió tu perspectiva esa experiencia?",
+          "id": 25
+        },
+        {
+          "type": "open",
+          "prompt": "¿Hay algún acontecimiento histórico o social que haya impactado tu vida personalmente? Cuéntalo. (Abierta) 5",
+          "id": 26
+        },
+        {
+          "type": "open",
+          "prompt": "Narra una ocasión en la que te hayas sentido verdaderamente orgulloso de ti mismo.",
+          "id": 27
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cuál ha sido la decisión más difícil que has tenido que tomar en tu vida? Explícala.",
+          "id": 28
+        },
+        {
+          "type": "open",
+          "prompt": "Describe una situación en la que hayas sentido mucho miedo. ¿Qué aprendiste de esa situación?",
+          "id": 29
+        },
+        {
+          "type": "open",
+          "prompt": "Cuenta una situación en la que te hayas sentido profundamente decepcionado o traicionado.",
+          "id": 30
+        },
+        {
+          "type": "open",
+          "prompt": "Relata un viaje o cambio importante que te haya transformado de alguna manera.",
+          "id": 31
+        },
+        {
+          "type": "open",
+          "prompt": "¿Puedes describir un momento en que cambiaste radicalmente tu forma de pensar sobre algo importante?",
+          "id": 32
+        },
+        {
+          "type": "open",
+          "prompt": "Narra una experiencia de logro académico o profesional que haya significado mucho para ti.",
+          "id": 33
+        },
+        {
+          "type": "open",
+          "prompt": "Describe una etapa de tu vida que consideres especialmente difícil. ¿Qué la hizo difícil?",
+          "id": 34
+        },
+        {
+          "type": "open",
+          "prompt": "Cuenta algún encuentro o relación que haya cambiado tu manera de ver el mundo.",
+          "id": 35
+        },
+        {
+          "type": "open",
+          "prompt": "¿Recuerdas alguna situación en la que hayas tenido que pedir perdón sinceramente? ¿Qué ocurrió?",
+          "id": 36
+        },
+        {
+          "type": "open",
+          "prompt": "Narra una ocasión en la que asumiste un riesgo importante. ¿Cuál fue el resultado?",
+          "id": 37
+        },
+        {
+          "type": "open",
+          "prompt": "Describe un momento en que te hayas sentido en paz o pleno con tu vida.",
+          "id": 38
+        },
+        {
+          "type": "open",
+          "prompt": "Cuenta un episodio de tu vida que te haya enseñado una lección importante.",
+          "id": 39
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué acontecimiento consideras un punto de inflexión en tu vida? Explícalo.",
+          "id": 40
+        },
+        {
+          "type": "open",
+          "prompt": "Bloque 7: Autopercepción y narrativa personal (20 ítems abiertas) Nota: Profundiza en la autoimagen y la identidad narrativa del individuo. Según McAdams, cada persona construye una historia interiorizada sobre sí misma - un “mito personal” - que da sentido a su vida . Estas preguntas abiertas invitan a la reflexión sobre cómo uno se ve a sí mismo, los valores y creencias centrales, y la manera en que se cuenta su propia historia. Se exploran aspectos de identidad, auto-concepto y coherencia narrativa en primera persona. ¿Cómo describirías tu personalidad en tres palabras y por qué escogerías esas?",
+          "id": 41
+        },
+        {
+          "type": "open",
+          "prompt": "Si escribieras la historia de tu vida, ¿qué título le pondrías y por qué?",
+          "id": 42
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cuál dirías que es el tema central o el hilo conductor de tu vida hasta ahora?",
+          "id": 43
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué creencias fundamentales tienes sobre ti mismo como persona?",
+          "id": 44
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cómo crees que te ven las personas que te conocen bien?",
+          "id": 45
+        },
+        {
+          "type": "open",
+          "prompt": "Relata una anécdota que creas que refleja bien quién eres como persona.",
+          "id": 46
+        },
+        {
+          "type": "open",
+          "prompt": "Si pudieras hablar con tu \"yo\" de hace diez años, ¿qué le dirías sobre quién eres hoy?",
+          "id": 47
+        },
+        {
+          "type": "open",
+          "prompt": "¿En qué aspectos de tu vida te sientes más satisfecho contigo mismo?",
+          "id": 48
+        },
+        {
+          "type": "open",
+          "prompt": "¿Hay alguna metáfora o comparación que usarías para describir tu vida o tu forma de ser?",
+          "id": 49
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué papel juega tu familia de origen en la persona que eres actualmente?",
+          "id": 50
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cómo ha cambiado la visión de ti mismo desde que eras adolescente hasta ahora?",
+          "id": 51
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué es lo que más valoras de ti mismo en cuanto a carácter o habilidades?",
+          "id": 52
+        },
+        {
+          "type": "open",
+          "prompt": "¿Hay alguna historia familiar o cultural que influya en cómo te defines a ti mismo?",
+          "id": 53
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué te dices a ti mismo en tus momentos de mayor duda o inseguridad?",
+          "id": 54
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cómo te imaginas a ti mismo dentro de diez años?",
+          "id": 55
+        },
+        {
+          "type": "open",
+          "prompt": "Si tuvieras que resumir tu \"filosofía de vida\" en una frase, ¿cuál sería?",
+          "id": 56
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué capítulo de tu vida te gustaría revivir o reescribir , si pudieras?",
+          "id": 57
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué experiencias crees que han sido clave para formar tu identidad personal?",
+          "id": 58
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué rasgo tuyo crees que la gente malinterpreta o no percibe correctamente?",
+          "id": 59
+        },
+        {
+          "type": "open",
+          "prompt": "¿En qué momentos te sientes más auténtico y fiel a ti mismo? Describe alguno. (Abierta) 7.",
+          "id": 60
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Bloque 8: Emociones específicas (20 ítems)",
+      "description": "Emociones específicas (20 ítems).",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Cuando me enfado, generalmente lo demuestro abiertamente.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta reconocer ante otros cuando algo me asusta de verdad.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo llorar cuando me siento triste, sin importar dónde esté.",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "Las pequeñas cosas del día a día pueden alegrarme el día fácilmente.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Siento culpa después de explotar de ira con alguien.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "El miedo a fracasar a veces me paraliza e impide que actúe.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "Cuando estoy muy feliz, me vuelvo especialmente hablador y enérgico.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "Si algo me provoca mucha tristeza, tiendo a aislarme de los demás.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo enfadarme conmigo mismo más que con los demás cuando algo sale mal.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Ante situaciones de peligro, mantengo la calma en lugar de entrar en pánico.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Expreso el afecto y el cariño a mis seres queridos sin reservas.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "Reconozco que a veces siento envidia de los demás.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "Ante una crítica, primero siento rabia antes de poder pensar con claridad.",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Me avergüenza mostrar mi vulnerabilidad emocional frente a otros.",
+          "id": 14
+        },
+        {
+          "type": "open",
+          "prompt": "Describe una situación reciente que te haya hecho enojar mucho. ¿Cómo reaccionaste?",
+          "id": 15
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué cosas suelen desencadenar tu tristeza más profunda?",
+          "id": 16
+        },
+        {
+          "type": "open",
+          "prompt": "Relata una ocasión en que hayas sentido miedo extremo. ¿Qué hiciste al respecto?",
+          "id": 17
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué tipo de situaciones te producen mayor alegría o ilusión? Da un ejemplo.",
+          "id": 18
+        },
+        {
+          "type": "open",
+          "prompt": "Cuenta un momento en que hayas sentido una gran sorpresa. ¿Cómo te afectó?",
+          "id": 19
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cómo expresas el amor o el cariño hacia las personas que más te importan?",
+          "id": 20
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Bloque 8: Identidad y autoconcepto (20 ítems)",
+      "description": "Identidad y autoconcepto (20 ítems).",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Tengo un sentido muy claro de quién soy y cuáles son mis valores.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "A veces siento que mi yo público es distinto de mi yo privado.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "Mi identidad está fuertemente ligada a mi familia y mis orígenes.",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "He cuestionado mis creencias o valores fundamentales alguna vez.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Me siento orgulloso de mi identidad cultural y de ser quien soy.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "Cambio mi forma de ser dependiendo de con quién estoy.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "Me siento cómodo con mi identidad de género y mi rol en la sociedad.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "Siento que todavía estoy buscando cuál es mi lugar en el mundo.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "Valoro las tradiciones y costumbres que forman parte de quien soy.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "He pasado por alguna \"crisis de identidad\" sin saber bien quién era.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Mi trabajo o carrera es una parte central de cómo me defino.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "Me adapto a distintos entornos sin traicionar mi esencia personal.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "La espiritualidad o religión (si la tengo) influye mucho en mi identidad personal. (1-5) 10",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy muy consciente de cómo las diferentes facetas de mi identidad (personal, familiar , profesional, cultural) se integran entre sí.",
+          "id": 14
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué aspectos de tu identidad personal consideras más importantes?",
+          "id": 15
+        },
+        {
+          "type": "open",
+          "prompt": "¿Ha habido algún momento clave que definiera quién eres hoy? Explícalo.",
+          "id": 16
+        },
+        {
+          "type": "open",
+          "prompt": "¿En qué medida sientes que tu identidad ha sido influida por la sociedad o cultura en la que creciste?",
+          "id": 17
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué rol (ej. hijo, amigo, profesional) sientes que más te define y por qué?",
+          "id": 18
+        },
+        {
+          "type": "open",
+          "prompt": "¿Hay partes de tu identidad que mantienes ocultas o que crees que otros no entienden?",
+          "id": 19
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cómo ha evolucionado tu sentido de identidad desde tu adolescencia hasta hoy?",
+          "id": 20
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Bloque 8: Experiencias traumáticas (20 ítems)",
+      "description": "Experiencias traumáticas (20 ítems).",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "He vivido experiencias muy dolorosas o traumáticas en mi vida.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "A veces tengo recuerdos o pesadillas recurrentes sobre momentos difíciles del pasado.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo evitar lugares o situaciones que me recuerdan algo traumático que viví.",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "Creo que los eventos difíciles del pasado me han hecho más fuerte.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Me cuesta confiar en la gente a raíz de experiencias negativas previas.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "He buscado ayuda profesional para procesar algún trauma o experiencia dura.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "Aún siento culpa o vergüenza por algo terrible que me ocurrió (o que hice).",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "Me considero una persona resiliente frente a la adversidad.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "En momentos de estrés, a veces reacciono exageradamente debido a heridas del pasado.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Tengo dificultad para recordar claramente ciertos eventos muy dolorosos de mi vida.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Siento que un evento traumático del pasado todavía afecta cómo vivo hoy.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "He hablado abiertamente con alguien de confianza sobre mis experiencias más difíciles.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "Trato de no pensar en ciertos episodios de mi vida porque son demasiado dolorosos.",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Siento que incluso de mis peores experiencias he aprendido algo valioso.",
+          "id": 14
+        },
+        {
+          "type": "open",
+          "prompt": "Si has vivido alguna experiencia traumática, ¿cómo describirías su impacto en tu vida?",
+          "id": 15
+        },
+        {
+          "type": "open",
+          "prompt": "¿Hubo algún periodo especialmente marcado por la adversidad en tu vida? Cuéntalo.",
+          "id": 16
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué estrategias has utilizado para sobreponerte a situaciones muy difíciles o traumáticas?",
+          "id": 17
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cómo crees que te han cambiado las experiencias dolorosas que has vivido?",
+          "id": 18
+        },
+        {
+          "type": "open",
+          "prompt": "¿Hay algún recuerdo difícil que aún te cueste superar o comprender? Descríbelo.",
+          "id": 19
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué le dirías a tu \"yo\" del pasado que pasó por esa época difícil o traumática?",
+          "id": 20
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Bloque 8: Fortalezas personales (20 ítems)",
+      "description": "Fortalezas personales (20 ítems)",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Me considero una persona resiliente que se recupera rápido de las dificultades.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy capaz de mantener la esperanza incluso en circunstancias muy adversas.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "La gente suele acudir a mí por mi capacidad de escuchar y apoyar .",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy creativo a la hora de resolver problemas.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Tiendo a ver el lado positivo de las cosas, incluso cuando van mal.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "Mantengo la calma bajo presión mejor que la mayoría de la gente.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy perseverante: si me propongo algo, sigo adelante aunque sea difícil.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "Se me da bien mediar y resolver conflictos entre personas.",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "Estoy dispuesto a aprender de mis errores para mejorar .",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Me considero una persona justa y trato a los demás con equidad.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Confío en mi intuición para tomar decisiones importantes.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "Tengo facilidad para adaptarme a nuevas situaciones y contextos.",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "Sé trabajar en equipo aprovechando lo mejor de cada persona.",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Mi sentido del humor me ayuda a enfrentar momentos difíciles.",
+          "id": 14
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cuáles dirías que son tus mayores fortalezas personales? Da ejemplos. (Abierta) 14.",
+          "id": 15
+        },
+        {
+          "type": "open",
+          "prompt": "Narra una situación en la que tus cualidades o virtudes te ayudaron a superar un obstáculo.",
+          "id": 16
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué habilidad o rasgo crees que te diferencia positivamente de los demás?",
+          "id": 17
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué crees que valoran más de ti las personas que te conocen bien?",
+          "id": 18
+        },
+        {
+          "type": "open",
+          "prompt": "Describe un momento en el que te sorprendiste a ti mismo por tu propia capacidad o fortaleza.",
+          "id": 19
+        },
+        {
+          "type": "open",
+          "prompt": "¿En qué aspectos de tu personalidad te sientes más confiado o seguro?",
+          "id": 20
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Bloque 8: Proyección de futuro (20 ítems)",
+      "description": "Proyección de futuro (20 ítems)",
+      "items": [
+        {
+          "type": "likert",
+          "prompt": "Tengo una visión clara de dónde me gustaría estar dentro de cinco años.",
+          "id": 1
+        },
+        {
+          "type": "likert",
+          "prompt": "Me preocupa excesivamente lo que pueda pasar en el futuro.",
+          "id": 2
+        },
+        {
+          "type": "likert",
+          "prompt": "Suelo fijarme objetivos a largo plazo y trabajar hacia ellos.",
+          "id": 3
+        },
+        {
+          "type": "likert",
+          "prompt": "Soy optimista respecto a mi futuro personal.",
+          "id": 4
+        },
+        {
+          "type": "likert",
+          "prompt": "Me da miedo que el futuro me traiga sorpresas desagradables.",
+          "id": 5
+        },
+        {
+          "type": "likert",
+          "prompt": "Estoy haciendo en el presente lo necesario para tener el futuro que deseo.",
+          "id": 6
+        },
+        {
+          "type": "likert",
+          "prompt": "A veces siento que los mejores años de mi vida ya pasaron.",
+          "id": 7
+        },
+        {
+          "type": "likert",
+          "prompt": "Me imagino formando mi propia familia en el futuro (si no la tengo aún).",
+          "id": 8
+        },
+        {
+          "type": "likert",
+          "prompt": "Tengo planes concretos para mi desarrollo profesional en los próximos años.",
+          "id": 9
+        },
+        {
+          "type": "likert",
+          "prompt": "Temo no lograr las metas que me he propuesto para el futuro.",
+          "id": 10
+        },
+        {
+          "type": "likert",
+          "prompt": "Confío en que el futuro traerá cosas buenas, incluso si ahora hay dificultades.",
+          "id": 11
+        },
+        {
+          "type": "likert",
+          "prompt": "Imagino cómo será mi vida en la vejez y qué legado me gustaría dejar .",
+          "id": 12
+        },
+        {
+          "type": "likert",
+          "prompt": "Prefiero no pensar mucho en el futuro y centrarme en el presente.",
+          "id": 13
+        },
+        {
+          "type": "likert",
+          "prompt": "Me esfuerzo por mantener hábitos saludables hoy para asegurarme un buen futuro.",
+          "id": 14
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cómo te imaginas tu vida dentro de diez años?",
+          "id": 15
+        },
+        {
+          "type": "open",
+          "prompt": "¿Qué esperas lograr o experimentar antes de los 40 años?",
+          "id": 16
+        },
+        {
+          "type": "open",
+          "prompt": "¿Cuáles son tus mayores sueños o aspiraciones para el futuro?",
+          "id": 17
+        },
+        {
+          "type": "open",
+          "prompt": "¿Hay algo del futuro que te genere temor o ansiedad? Explícalo.",
+          "id": 18
+        },
+        {
+          "type": "open",
+          "prompt": "Si pudieras mandar un mensaje a tu \"yo\" del futuro, ¿qué le dirías o preguntarías?",
+          "id": 19
+        },
+        {
+          "type": "open",
+          "prompt": "¿En qué aspectos de tu vida futura piensas más a menudo (ej. familia, carrera, dónde vivir)?",
+          "id": 20
+        }
+      ]
+    }
+  ]
+}
